@@ -39,14 +39,18 @@ The extracellular potential just outside the membrane is termed vext[0] and is c
 ### Cell Morphology and Parameters
 
 <img src="https://github.com/tomriis/TemporalInterference/blob/cell_models/figures/NeuronDendExample.png" width=100% height=75% align="middle"/>
-##### Figure 3.
+
+##### Figure 3. Example morphology and applied extracellular potential of 40mV at 300 Hz.
 
   
 <img src="https://github.com/tomriis/TemporalInterference/blob/cell_models/figures/NeuronSimple1k.png" width=100% height=75% align="middle"/>
-##### Figure 4.
+
+##### Figure 4. Simple morphology and applied extracellular potential of 40mV at 1000 Hz.
 
 
-The file above shows only the parameters directly specified by us for each part of the cell. For each compartment the complete list of parameters is given by the table below.
+The cell shape above is specified in the cellN.hoc files. In addition to cell shape, the user can control all parameters of the cell from intercellular resistivity (Ra) to ion conductances (gk_bar, gna_bar, etc). The general classes of parameters and their units are listed below.
+
+<img src="https://github.com/tomriis/TemporalInterference/blob/cell_models/figures/Parameters.png"/>
 
 ### Defining Extracellular Field
 In a similar manner the time varying extracellular field can be determined for all parts of the cell for all times.
