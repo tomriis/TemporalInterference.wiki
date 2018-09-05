@@ -17,7 +17,7 @@ The equation states that the net transmembrane current (left side) is equal to t
 <br><br>
 <img src="https://github.com/tomriis/TemporalInterference/blob/master/figures/NeuronModelCircuit.png" align="middle"/>
 
-##### Figure 1.    Default cell in NEURON with extracellular medium connected to ground. **_S. Appukuttan et al. Journal of Neuroscience Methods(2017)_**
+##### Figure 1.    Default cell in NEURON with extracellular medium connected to ground. **_S. Appukuttan et al. Journal of Neuroscience Methods (2017)_**
 
 
 In typical neuron simulations, the extracellular medium is considered to be connected to ground. When no extracellular field is present, the membrane potential is calculated as <a href="https://www.codecogs.com/eqnedit.php?latex=v&space;=&space;v_i&space;-&space;v_{extracellular}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?v&space;=&space;v_{intracellular}&space;-&space;v_{extracellular}" title="v = v_i - v_{extracellular}" /></a>. Incorporating extracellular fields in NEURON adds a layer between v_extracellular and ground as shown in the figure below. 
@@ -26,7 +26,7 @@ In typical neuron simulations, the extracellular medium is considered to be conn
 <img src="https://github.com/tomriis/TemporalInterference/blob/master/figures/Extracellular.png" align="middle"/>
 
 
-##### Figure 2.    Neuron with extracellular mechanism. **_S. Appukuttan et al. Journal of Neuroscience Methods(2017)_**
+##### Figure 2.    Neuron with extracellular mechanism. **_S. Appukuttan et al. Journal of Neuroscience Methods (2017)_**
 
 The extracellular potential just outside the membrane is termed vext[0] and is controllable by the user. Since it is no longer connected to ground it can influence the membrane potential. A second layer not shown in the figure can be added to model more complex biophysical phenomenon like myelination or nearest-neighbor extracellular interactions. 
 
