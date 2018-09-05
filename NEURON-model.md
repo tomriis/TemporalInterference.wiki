@@ -13,9 +13,9 @@ The equation states that the net transmembrane current (left side) is equal to t
 [NEURON Documentation](https://www.neuron.yale.edu/neuron/static/papers/nc97/nsimenv.pdf)
 
 ### Extracellular Fields
-<img src="https://github.com/tomriis/TemporalInterference/blob/cell_models/figures/NeuronModelCable.png" align="middle"/>
+<img src="https://github.com/tomriis/TemporalInterference/blob/master/figures/NeuronModelCable.png" align="middle"/>
 <br><br>
-<img src="https://github.com/tomriis/TemporalInterference/blob/cell_models/figures/NeuronModelCircuit.png" align="middle"/>
+<img src="https://github.com/tomriis/TemporalInterference/blob/master/figures/NeuronModelCircuit.png" align="middle"/>
 
 ##### Figure 1.    Default cell in NEURON with extracellular medium connected to ground. **_S. Appukuttan et al. Journal of Neuroscience Methods(2017)_**
 
@@ -23,7 +23,7 @@ The equation states that the net transmembrane current (left side) is equal to t
 In typical neuron simulations, the extracellular medium is considered to be connected to ground. When no extracellular field is present, the membrane potential is calculated as <a href="https://www.codecogs.com/eqnedit.php?latex=v&space;=&space;v_i&space;-&space;v_{extracellular}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?v&space;=&space;v_{intracellular}&space;-&space;v_{extracellular}" title="v = v_i - v_{extracellular}" /></a>. Incorporating extracellular fields in NEURON adds a layer between v_extracellular and ground as shown in the figure below. 
 
 
-<img src="https://github.com/tomriis/TemporalInterference/blob/cell_models/figures/Extracellular.png" align="middle"/>
+<img src="https://github.com/tomriis/TemporalInterference/blob/master/figures/Extracellular.png" align="middle"/>
 
 
 ##### Figure 2.    Neuron with extracellular mechanism. **_S. Appukuttan et al. Journal of Neuroscience Methods(2017)_**
@@ -35,19 +35,19 @@ The extracellular potential just outside the membrane is termed vext[0] and is c
 ## Model
 ### Cell Morphology and Parameters
 
-<img src="https://github.com/tomriis/TemporalInterference/blob/cell_models/figures/NeuronDendExample.png" width=100% height=75% align="middle"/>
+<img src="https://github.com/tomriis/TemporalInterference/blob/master/figures/NeuronDendExample.png" width=100% height=75% align="middle"/>
 
 ##### Figure 3. Example morphology and applied extracellular potential of 40mV at 300 Hz.
 
   
-<img src="https://github.com/tomriis/TemporalInterference/blob/cell_models/figures/NeuronSimple1k.png" width=100% height=75% align="middle"/>
+<img src="https://github.com/tomriis/TemporalInterference/blob/master/figures/NeuronSimple1k.png" width=100% height=75% align="middle"/>
 
 ##### Figure 4. Simple morphology and applied extracellular potential of 40mV at 1000 Hz.
 
 
 The cell shape above is specified in the cellN.hoc files. In addition to cell shape, the user can control all parameters of the cell from intercellular resistivity (Ra) to ion conductances (gk_bar, gna_bar, etc). The general classes of parameters and their units are listed below.
 
-<img src="https://github.com/tomriis/TemporalInterference/blob/cell_models/figures/Parameters.png"/>
+<img src="https://github.com/tomriis/TemporalInterference/blob/master/figures/Parameters.png"/>
 
 ### Defining time varying extracellular potentials
 The extracellular potential can be determined for each compartment of the cell for all times. The fields are read in from .txt files and applied in the ecstim_cellN.hoc files.
