@@ -7,23 +7,20 @@ This wiki gives a simple explanation of parameters and setup of the NEURON model
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=c_j&space;\frac{dv_j}{dt}&space;&plus;&space;i_{ion_{j}}&space;=&space;\sum_{k}{\frac{v_k-v_j}{r_{jk}}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_j&space;\frac{dv_j}{dt}&space;&plus;&space;i_{ion_{j}}&space;=&space;\sum_{k}{\frac{v_k-v_j}{r_{jk}}}" title="c_j \frac{dv_j}{dt} + i_{ion_{j}} = \sum_{k}{\frac{v_k-v_j}{r_{jk}}}" /></a>
 
-The equation states that the net transmembrane current (left side) is equal to the sum of the axial currents entering the compartment from all other compartments. The transmembrane voltage, <a href="https://www.codecogs.com/eqnedit.php?latex=v_j" target="_blank"><img src="https://latex.codecogs.com/gif.latex?v_j" title="v_j" /></a>, and current, <a href="https://www.codecogs.com/eqnedit.php?latex=i_j" target="_blank"><img src="https://latex.codecogs.com/gif.latex?i_{ion_j}" title="i_{ion_j}" /></a>, can be specified by passive ion channels or voltage dependent Hodgkin-Huxely type channels.
+The equation states that the net transmembrane current (left side) is equal to the sum of the axial currents (right side) entering the compartment from all other compartments. The transmembrane voltage, <a href="https://www.codecogs.com/eqnedit.php?latex=v_j" target="_blank"><img src="https://latex.codecogs.com/gif.latex?v_j" title="v_j" /></a>, and current, <a href="https://www.codecogs.com/eqnedit.php?latex=i_j" target="_blank"><img src="https://latex.codecogs.com/gif.latex?i_{ion_j}" title="i_{ion_j}" /></a>, for each compartment can be specified to evolve as passive ion channels or voltage dependent Hodgkin-Huxely type channels.
 
 ***
-
 [NEURON Documentation](https://www.neuron.yale.edu/neuron/static/papers/nc97/nsimenv.pdf)
 
 ### Extracellular Fields
 <img src="https://github.com/tomriis/TemporalInterference/blob/cell_models/figures/NeuronModelCable.png" align="middle"/>
-
-
-
+<br><br>
 <img src="https://github.com/tomriis/TemporalInterference/blob/cell_models/figures/NeuronModelCircuit.png" align="middle"/>
 
+##### Figure 1.    Default cell in NEURON with extracellular medium connected to ground. **_S. Appukuttan et al. Journal of Neuroscience Methods(2017)_**
 
-##### Figure 1.    Single cell in NEURON. **_S. Appukuttan et al. Journal of Neuroscience Methods(2017)_**
 
-All points outside the membrane are typically considered to be connected to ground. When no extracellular field is present the membrane potential is calculated as <a href="https://www.codecogs.com/eqnedit.php?latex=v&space;=&space;v_i&space;-&space;v_{extracellular}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?v&space;=&space;v_{intracellular}&space;-&space;v_{extracellular}" title="v = v_i - v_{extracellular}" /></a>. Incorporating extracellular fields in NEURON adds a layer between v_extracellular and ground as shown in the figure below. 
+In typical neuron simulations, the extracellular medium is considered to be connected to ground. When no extracellular field is present, the membrane potential is calculated as <a href="https://www.codecogs.com/eqnedit.php?latex=v&space;=&space;v_i&space;-&space;v_{extracellular}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?v&space;=&space;v_{intracellular}&space;-&space;v_{extracellular}" title="v = v_i - v_{extracellular}" /></a>. Incorporating extracellular fields in NEURON adds a layer between v_extracellular and ground as shown in the figure below. 
 
 
 <img src="https://github.com/tomriis/TemporalInterference/blob/cell_models/figures/Extracellular.png" align="middle"/>
@@ -52,5 +49,5 @@ The cell shape above is specified in the cellN.hoc files. In addition to cell sh
 
 <img src="https://github.com/tomriis/TemporalInterference/blob/cell_models/figures/Parameters.png"/>
 
-### Defining Extracellular Field
-In a similar manner the time varying extracellular field can be determined for all parts of the cell for all times.
+### Defining time varying extracellular potentials
+The extracellular potential can be determined for each compartment of the cell for all times. The fields are read in from .txt files and applied in the ecstim_cellN.hoc files.
